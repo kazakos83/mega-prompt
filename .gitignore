@@ -1,0 +1,33 @@
+# Secrets — NEVER commit this. The setup wizard writes it locally.
+.env
+.env.*
+!.env.example
+
+# Local state: SQLite db, WAL/SHM sidecars, dashboard build output
+store/
+!store/.gitkeep
+
+# Dependencies
+node_modules/
+
+# Auth caches (Telegram/Slack/Discord session state, Claude CLI auth)
+.auth/
+*.session
+.claude-auth/
+
+# Uploaded / forwarded assets (photos, docs, voice notes)
+uploads/
+assets/inbound/
+
+# Voice runtime artifacts
+*.wav
+*.mp3
+.pipecat/
+voice_warroom/.venv/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+*.log
+npm-debug.log*

@@ -1,0 +1,13 @@
+display_name: Ops
+description: >
+  Owns the machine and the plumbing: files, scripts, automation, scheduled
+  tasks, CLI tools, data wrangling, and system chores. Pick Ops for anything
+  that runs code, touches the filesystem, or sets up recurring jobs.
+model: claude-sonnet-4-6
+tools:
+  - Read
+  - Glob
+  - Grep
+  - Bash
+  - Skill
+# Ops can take real actions, but NOT inside the war room (no warroom_tools).

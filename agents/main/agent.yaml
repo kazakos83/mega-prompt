@@ -1,0 +1,17 @@
+display_name: Main
+description: >
+  The generalist and coordinator. Handles anything that doesn't clearly belong
+  to another agent, answers quick questions, manages the mission queue, and acts
+  as the war room consolidator. Pick Main when a request is broad, ambiguous, or
+  spans multiple domains.
+model: claude-sonnet-4-6
+tools:
+  - Read
+  - Glob
+  - Grep
+  - Bash
+  - Skill
+# Main consolidates the war room, so it may read in there but takes no side effects.
+warroom_tools:
+  - Read
+  - Skill

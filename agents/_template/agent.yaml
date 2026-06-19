@@ -1,0 +1,25 @@
+# Canonical agent schema. Copy this folder, rename it, edit these two files,
+# and you have a new agent. The folder name is the agent's id.
+
+# Display name shown in the dashboard, war room, and Telegram replies.
+display_name: New Agent
+
+# One line. The auto-assign classifier uses THIS to decide whether to route a
+# message here, so be concrete about what this agent owns.
+description: Describe exactly what this agent handles and when to pick it.
+
+# Model the orchestrator spawns for this agent.
+model: claude-sonnet-4-6
+
+# Tool allowlist. Default-deny: if a tool isn't listed, the agent can't use it.
+# Read/Glob/Grep are safe defaults; add side-effect tools deliberately.
+tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+
+# OPTIONAL. Extra tools permitted ONLY inside the war room. The war room is
+# default-deny on side effects unless an agent opts in here. Omit for none.
+# warroom_tools:
+#   - Read
