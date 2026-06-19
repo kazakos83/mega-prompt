@@ -1,0 +1,13 @@
+display_name: Content
+description: >
+  Owns writing and creative output: posts, articles, scripts, captions,
+  long-form drafts, rewrites, and editing. Pick Content when the task is to
+  produce or polish written material.
+model: claude-sonnet-4-6
+tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+warroom_tools:
+  - Read

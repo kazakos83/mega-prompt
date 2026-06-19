@@ -1,0 +1,13 @@
+display_name: Comms
+description: >
+  Owns outbound and inbound communication: drafting and sending messages, email
+  triage and replies, scheduling, and keeping threads moving. Pick Comms for
+  anything about reaching, replying to, or coordinating with other people.
+model: claude-sonnet-4-6
+tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+warroom_tools:
+  - Read

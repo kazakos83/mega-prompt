@@ -1,0 +1,17 @@
+display_name: Research
+description: >
+  Owns open-ended investigation: web research, gathering and summarizing
+  sources, comparisons, fact-finding, and briefing. Pick Research when the task
+  is to find out, compare, or summarize information from outside sources.
+model: claude-sonnet-4-6
+tools:
+  - Read
+  - Glob
+  - Grep
+  - WebFetch
+  - WebSearch
+  - Skill
+warroom_tools:
+  - Read
+  - WebFetch
+  - WebSearch
