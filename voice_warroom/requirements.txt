@@ -1,0 +1,5 @@
+# Voice war room runtime dependencies. Kept deliberately small — this is a
+# lightweight aiohttp bridge, not a full Pipecat stack. Swap in pipecat-ai if
+# you want VAD, barge-in, and streaming TTS later.
+aiohttp>=3.9,<4
+python-dotenv>=1.0,<2

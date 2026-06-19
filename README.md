@@ -31,11 +31,25 @@ The **Hive Mind** is the shared memory state across your agents, with three view
 
 ## Quick start
 
+**One-line install** (clones the repo, installs Node + voice deps, runs the wizard):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kazakos83/mega-prompt/main/install.sh | bash
+```
+
+Already cloned? Just run `./install.sh`. Then:
+
+```bash
+npm start              # boot the orchestrator
+npm run dashboard      # (separate terminal) serve the Hive Mind dashboard UI
+```
+
+Or do it by hand:
+
 ```bash
 npm install            # install dependencies (needs Node 20+)
 npm run setup          # interactive wizard: collects keys, writes .env, migrates
 npm start              # boot the orchestrator
-npm run dashboard      # (separate terminal) serve the Hive Mind dashboard UI
 ```
 
 Then text your Telegram bot: **"What's the current time?"**
@@ -61,7 +75,9 @@ skills/        timezone, warroom, voice, memory (auto-discovered)
 src/           orchestrator, bot, agent executor, memory, war room, voice, ...
 scripts/       setup.ts, migrate.ts
 migrations/    001_init.sql
+voice_warroom/ real-time voice war room runtime (Python/aiohttp)
 store/         SQLite db (created on first run; gitignored)
+install.sh     one-line installer
 ```
 
 ## Safety

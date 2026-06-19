@@ -23,6 +23,9 @@ assets/inbound/
 *.wav
 *.mp3
 .pipecat/
+voice_warroom/.venv/
+__pycache__/
+*.pyc
 
 # OS / editor noise
 .DS_Store
